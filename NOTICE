@@ -1,0 +1,19 @@
+Webstudio for Dopame OS — third-party notices
+
+This package bundles components from the following projects:
+
+- Webstudio community builder and CLI — GNU Affero General Public License v3.0
+  https://github.com/webstudio-community/webstudio-fork
+- Webstudio community publisher — GNU Affero General Public License v3.0
+  https://github.com/webstudio-community/webstudio-publisher
+- PostgreSQL — PostgreSQL License
+  https://www.postgresql.org/about/licence/
+- PostgREST — MIT License
+  https://github.com/PostgREST/postgrest
+- Silo / MinIO-compatible object storage — GNU Affero General Public License v3.0
+  https://github.com/pgsty/silo
+- Node.js and npm — MIT License
+  https://github.com/nodejs/node
+  https://github.com/npm/cli
+
+The Webstudio AGPL-3.0 licence text is included in LICENSE. Other components retain their respective licences in their bundled source packages and metadata.

@@ -1,11 +1,12 @@
 {
-  "name": "my-app",
+  "name": "webstudio",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "acdev dev",
     "build": "acdev build",
-    "check": "acdev check"
+    "check": "acdev check",
+    "assemble": "bash scripts/assemble-bundle-linux.sh"
   },
   "devDependencies": {
     "@acde/api": "file:./.acde-sdk"
