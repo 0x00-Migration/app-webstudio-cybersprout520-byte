@@ -71,6 +71,8 @@ acdev check --platform linux
 acdev build
 ```
 
+For a one-command local install after cloning, run `sh install.sh`.
+
 To reproduce the bundled runtime from the pinned upstream images:
 
 ```bash
